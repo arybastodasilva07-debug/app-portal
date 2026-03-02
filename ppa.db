@@ -1,0 +1,7 @@
+git init
+git add .
+git commit -m "primeira versão"
+git branch -M main
+git remote add origin
+hattps://github.com/PORTAL_PEDAGOGICO/app-portal.git
+git push -u origin main
